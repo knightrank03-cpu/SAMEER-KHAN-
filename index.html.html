@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sameer Khan is a freelance SEO specialist helping businesses grow through technical SEO, on-page SEO, ethical link building, and AI search optimization.">
+  <meta name="theme-color" content="#080b16">
+  <title>Sameer Khan — SEO Strategist & Digital Growth Partner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080b16;--panel:#101629;--panel2:#141d33;--text:#f4f7ff;--muted:#a3aec5;--line:rgba(255,255,255,.1);--blue:#6d8cff;--cyan:#5eead4;--purple:#a78bfa;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.65}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 15% 10%,rgba(83,108,255,.16),transparent 38%),radial-gradient(ellipse at 85% 35%,rgba(94,234,212,.09),transparent 32%),linear-gradient(180deg,#080b16,#0a1020 55%,#080b16)}
+    a{color:inherit;text-decoration:none}
+    button,input,textarea{font:inherit}
+    .container{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .top-glow{position:fixed;width:420px;height:420px;border-radius:50%;background:rgba(87,117,255,.09);filter:blur(90px);pointer-events:none;z-index:-1;top:5%;left:35%}
+    .nav-wrap{position:fixed;z-index:20;top:0;left:0;width:100%;border-bottom:1px solid transparent;transition:.3s}
+    .nav-wrap.scrolled{background:rgba(8,11,22,.82);backdrop-filter:blur(18px);border-color:var(--line)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:11px;font-family:"Space Grotesk";font-weight:700;letter-spacing:-.5px}
+    .brand-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#07101c;font-weight:800;box-shadow:0 8px 30px #6d8cff35}
+    .brand small{display:block;color:var(--muted);font:500 10px "DM Sans";letter-spacing:2px;text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:27px;color:#c1cbe0;font-size:13px}
+    .nav-links a{transition:.25s}.nav-links a:hover{color:var(--cyan)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:12px;font-weight:700;font-size:13px;transition:.25s;border:1px solid transparent}
+    .nav-cta,.btn-primary{background:linear-gradient(110deg,var(--blue),#7c6cff);color:white;box-shadow:0 10px 28px #647dff30}
+    .nav-cta:hover,.btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 36px #647dff55}
+    .btn-outline{border-color:var(--line);background:rgba(255,255,255,.025);color:var(--text)}
+    .btn-outline:hover{border-color:var(--cyan);transform:translateY(-3px)}
+    .menu-btn{display:none;background:none;color:white;border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:20px}
+    .hero{min-height:760px;padding:165px 0 100px;display:flex;align-items:center;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:55px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    .pulse{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 0 6px #5eead41a;animation:pulse 1.8s infinite}
+    @keyframes pulse{50%{box-shadow:0 0 0 11px #5eead400}}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.1;letter-spacing:-1.5px}
+    h1{font-size:clamp(44px,6vw,76px);margin:22px 0}
+    .gradient{background:linear-gradient(100deg,#fff 5%,#8da5ff 48%,#5eead4 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy{max-width:590px;color:var(--muted);font-size:17px;line-height:1.85}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0 34px}
+    .micro-proof{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:12px}
+    .proof-line{height:1px;width:42px;background:linear-gradient(90deg,var(--cyan),transparent)}
+    .hero-visual{position:relative;min-height:450px;display:grid;place-items:center}
+    .orbit{position:absolute;border:1px solid #9aabff25;border-radius:50%;width:390px;height:390px;animation:spin 32s linear infinite}
+    .orbit.two{width:300px;height:300px;border-style:dashed;animation-direction:reverse;animation-duration:24s}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .orbit:before,.orbit:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 20px var(--cyan)}
+    .orbit:before{top:42px;left:58px}.orbit:after{bottom:48px;right:42px;background:var(--purple);box-shadow:0 0 20px var(--purple)}
+    .profile-card{width:min(330px,85%);padding:28px;border-radius:25px;border:1px solid #ffffff20;background:linear-gradient(145deg,#17223dce,#0e1428ed);backdrop-filter:blur(16px);box-shadow:0 30px 90px #0008,0 0 70px #6d8cff18;position:relative;z-index:2;transform:rotate(-3deg);animation:float 6s ease-in-out infinite}
+    @keyframes float{50%{transform:translateY(-13px) rotate(1deg)}}
+    .card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+    .mini-label{font-size:10px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+    .live{font-size:10px;color:var(--cyan);border:1px solid #5eead444;border-radius:30px;padding:5px 9px}
+    .monogram{height:100px;width:100px;border-radius:27px;display:grid;place-items:center;font:700 44px "Space Grotesk";background:linear-gradient(135deg,#6d8cff,#5eead4);color:#08111d;margin-bottom:20px;box-shadow:0 15px 40px #6d8cff35}
+    .profile-card h3{font-size:25px;letter-spacing:-.8px}.profile-card p{color:var(--muted);font-size:13px;margin-top:5px}
+    .skill-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:23px}
+    .skill-pills span{font-size:10px;color:#dce5ff;border:1px solid var(--line);background:#ffffff08;padding:6px 9px;border-radius:30px}
+    .floating-chip{position:absolute;z-index:3;padding:12px 15px;border:1px solid var(--line);background:#111a2ee8;backdrop-filter:blur(12px);border-radius:14px;font-size:12px;box-shadow:0 15px 40px #0005;animation:float 5s ease-in-out infinite}
+    .chip-one{top:45px;right:0}.chip-two{bottom:50px;left:0;animation-delay:-2s}
+    .chip-icon{color:var(--cyan);font-size:17px;margin-right:6px}
+    .trust-strip{border-block:1px solid var(--line);padding:23px 0;background:#ffffff03}
+    .trust-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#b6c2dc;font-size:12px}
+    .trust-inner span{display:flex;align-items:center;gap:8px}.trust-inner b{color:var(--cyan);font-size:16px}
+    section{padding:105px 0}
+    .section-head{max-width:690px;margin-bottom:48px}
+    .section-head.center{text-align:center;margin-inline:auto}
+    .section-head h2{font-size:clamp(34px,4vw,52px);margin:15px 0}
+    .section-head p{color:var(--muted);font-size:15px;line-height:1.8}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .about-panel{min-height:370px;border-radius:26px;border:1px solid var(--line);background:radial-gradient(circle at 25% 20%,#6d8cff28,transparent 45%),linear-gradient(145deg,#141d33,#0d1325);padding:35px;position:relative;overflow:hidden}
+    .about-panel:after{content:"SK";position:absolute;font:700 190px "Space Grotesk";color:#ffffff08;right:-5px;bottom:-45px}
+    .about-panel .big-number{font:700 76px "Space Grotesk";letter-spacing:-6px;background:linear-gradient(90deg,var(--cyan),var(--blue));color:transparent;background-clip:text}
+    .about-panel h3{font-size:24px;margin:8px 0}.about-panel p{max-width:260px;color:var(--muted);font-size:13px}
+    .about-copy p{color:var(--muted);margin:17px 0;line-height:1.9;font-size:15px}
+    .check-list{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:25px}
+    .check-list span{font-size:13px;color:#dbe5f9}.check-list i{font-style:normal;color:var(--cyan);margin-right:8px}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service-card{padding:27px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,#121b30aa,#0d1426aa);transition:.35s;position:relative;overflow:hidden}
+    .service-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 0 0,#6d8cff18,transparent 55%);opacity:0;transition:.35s}
+    .service-card:hover{transform:translateY(-8px);border-color:#6d8cff77;box-shadow:0 20px 50px #0004}
+    .service-card:hover:before{opacity:1}
+    .service-icon{width:47px;height:47px;border-radius:14px;display:grid;place-items:center;background:#6d8cff20;color:#a9b9ff;font-size:21px;margin-bottom:23px;position:relative}
+    .service-card h3{font-size:19px;letter-spacing:-.4px;margin-bottom:11px;position:relative}
+    .service-card p{color:var(--muted);font-size:13px;line-height:1.8;position:relative}
+    .service-num{position:absolute;right:22px;top:22px;color:#ffffff20;font:600 12px "Space Grotesk"}
+    .timeline{max-width:800px;margin:auto;position:relative}
+    .timeline:before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--blue),var(--cyan),transparent)}
+    .timeline-item{position:relative;padding:0 0 35px 58px}
+    .timeline-dot{position:absolute;left:9px;top:5px;width:17px;height:17px;border:4px solid var(--bg);border-radius:50%;background:var(--cyan);box-shadow:0 0 0 1px var(--cyan)}
+    .timeline-card{border:1px solid var(--line);border-radius:18px;background:#111a2c;padding:24px 27px}
+    .timeline-meta{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--cyan);font-size:11px;text-transform:uppercase;letter-spacing:1px}
+    .timeline-card h3{font-size:21px;letter-spacing:-.5px;margin:10px 0}
+    .timeline-card p{color:var(--muted);font-size:13px;line-height:1.8}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;align-items:stretch}
+    .price-card{border:1px solid var(--line);border-radius:22px;padding:29px;background:linear-gradient(150deg,#121b30,#0c1324);position:relative}
+    .price-card.featured{border-color:#8297ff88;box-shadow:0 0 0 1px #8297ff22,0 25px 65px #536cff17;transform:translateY(-10px)}
+    .popular{position:absolute;top:17px;right:17px;background:#6d8cff22;color:#b8c6ff;border-radius:30px;padding:5px 9px;font-size:9px;letter-spacing:1px;text-transform:uppercase}
+    .price-card h3{font-size:22px;letter-spacing:-.5px}.price-card .price-desc{color:var(--muted);font-size:12px;margin:10px 0 22px;min-height:40px}
+    .price-line{height:1px;background:var(--line);margin:20px 0}
+    .price-card ul{list-style:none;display:grid;gap:13px;margin:22px 0 28px}
+    .price-card li{font-size:12px;color:#d4def2}.price-card li:before{content:"✓";color:var(--cyan);margin-right:9px}
+    .price-card .btn{width:100%}
+    .portfolio-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    .work-card{min-height:260px;border:1px solid var(--line);border-radius:21px;padding:28px;position:relative;overflow:hidden;background:linear-gradient(135deg,#17213b,#0d1426);display:flex;flex-direction:column;justify-content:flex-end;transition:.3s}
+    .work-card:hover{transform:translateY(-6px);border-color:#5eead466}
+    .work-card:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-60px;top:-90px;background:radial-gradient(circle,#6d8cff42,transparent 68%)}
+    .work-card:nth-child(2):before{background:radial-gradient(circle,#5eead43b,transparent 68%)}
+    .work-card:nth-child(3):before{background:radial-gradient(circle,#a78bfa42,transparent 68%)}
+    .work-card:nth-child(4):before{background:radial-gradient(circle,#fb923c35,transparent 68%)}
+    .work-tag{font-size:10px;color:var(--cyan);letter-spacing:1.5px;text-transform:uppercase;position:relative}
+    .work-card h3{font-size:25px;margin:10px 0;position:relative;letter-spacing:-.7px}
+    .work-card p{font-size:13px;color:var(--muted);max-width:420px;position:relative}
+    .work-note{margin-top:20px;color:#8794ae;font-size:11px}
+    .cta-band{border:1px solid #8297ff44;border-radius:25px;padding:55px;background:radial-gradient(circle at 85% 10%,#5eead41c,transparent 35%),linear-gradient(120deg,#172342,#10172a);display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .cta-band h2{font-size:clamp(29px,4vw,43px);max-width:620px;margin:13px 0}
+    .cta-band p{color:var(--muted);font-size:14px}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px}
+    .contact-info h3{font-size:25px;margin:14px 0}.contact-info>p{color:var(--muted);font-size:14px;line-height:1.8}
+    .contact-method{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+    .contact-method .service-icon{margin:0;width:42px;height:42px;flex-shrink:0}
+    .contact-method small{display:block;color:var(--muted);font-size:10px}.contact-method strong{font-size:13px;font-weight:600}
+    .contact-form{padding:28px;border:1px solid var(--line);border-radius:21px;background:#111a2c}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .field{margin-bottom:15px}.field label{display:block;color:#cbd6eb;font-size:11px;margin-bottom:7px}
+    .field input,.field textarea{width:100%;border:1px solid var(--line);background:#0a1121;color:white;padding:13px 14px;border-radius:10px;outline:none;font-size:13px;transition:.2s}
+    .field input:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #6d8cff18}
+    .field textarea{min-height:120px;resize:vertical}
+    .contact-form button{width:100%;cursor:pointer}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-links{display:flex;gap:18px}.footer-links a:hover{color:var(--cyan)}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.show{opacity:1;transform:translateY(0)}
+    .delay-1{transition-delay:.1s}.delay-2{transition-delay:.2s}.delay-3{transition-delay:.3s}
+    .back-top{position:fixed;right:22px;bottom:22px;width:43px;height:43px;border-radius:13px;border:1px solid var(--line);background:#18233d;color:white;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:15}
+    .back-top.visible{opacity:1;pointer-events:auto}
+    .whatsapp-float{position:fixed;left:22px;bottom:22px;z-index:15;background:#123b31;border:1px solid #25d36666;color:#b7ffcf;border-radius:30px;padding:11px 15px;font-size:12px;font-weight:700;box-shadow:0 10px 30px #0005;transition:.25s}
+    .whatsapp-float:hover{transform:translateY(-4px)}
+    @media(max-width:900px){.nav-links{gap:15px}.nav-links a{font-size:11px}.hero-grid{gap:20px}.services-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}.pricing-grid{grid-template-columns:1fr 1fr}.price-card.featured{transform:none}}
+    @media(max-width:700px){
+      .container{width:min(100% - 32px,var(--max))}nav{height:68px}.menu-btn{display:block}.nav-cta{display:none}
+      .nav-links{display:none;position:absolute;top:68px;left:0;width:100%;padding:20px 25px 25px;background:#0b1120f5;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}
+      .nav-links.open{display:flex}.nav-links a{font-size:14px}
+      .hero{padding:130px 0 65px;min-height:auto}.hero-grid{grid-template-columns:1fr}.hero-visual{min-height:390px;margin-top:5px}.orbit{width:320px;height:320px}.orbit.two{width:245px;height:245px}
+      h1{font-size:clamp(42px,12vw,62px)}.hero-copy{font-size:15px}.trust-inner{justify-content:flex-start}
+      section{padding:75px 0}.about-grid,.contact-grid{grid-template-columns:1fr}.about-panel{min-height:300px}
+      .services-grid{grid-template-columns:1fr}.pricing-grid{grid-template-columns:1fr}.portfolio-grid{grid-template-columns:1fr}
+      .cta-band{padding:32px 25px;align-items:flex-start;flex-direction:column}.form-row{grid-template-columns:1fr}
+      .check-list{grid-template-columns:1fr}.work-card{min-height:230px}
+    }
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    /* Higglo-inspired visual refresh: bright, editorial, colorful and conversion-focused */
+    :root{--bg:#f7f7fb;--panel:#ffffff;--panel2:#f0efff;--text:#171522;--muted:#686779;--line:rgba(25,20,45,.12);--blue:#6552ed;--cyan:#21a9d6;--purple:#b14bd6;--max:1160px}
+    body{background:var(--bg);color:var(--text)}
+    body:before{background:radial-gradient(ellipse at 12% 8%,rgba(177,75,214,.12),transparent 32%),radial-gradient(ellipse at 88% 22%,rgba(72,113,255,.12),transparent 30%),linear-gradient(180deg,#fbfaff,#f5f6fc 60%,#fbfaff)}
+    .top-glow{background:rgba(128,91,245,.13)}
+    .nav-wrap.scrolled{background:rgba(250,249,255,.88);border-color:var(--line);box-shadow:0 8px 30px rgba(29,23,55,.06)}
+    .brand{color:#171522}.brand-mark{background:linear-gradient(135deg,#7358f5,#d45bd1);color:#fff;box-shadow:0 8px 25px #8b65ed35}
+    .brand small{color:#777487}.nav-links{color:#555368}.nav-links a:hover{color:#7556ed}
+    .nav-cta,.btn-primary{background:linear-gradient(110deg,#7156f3,#c34fc9);color:#fff;box-shadow:0 10px 28px #8d62ed30}
+    .nav-cta:hover,.btn-primary:hover{box-shadow:0 15px 36px #8d62ed4d}
+    .btn-outline{border-color:rgba(25,20,45,.18);background:#fff;color:#211e30}
+    .btn-outline:hover{border-color:#8b5bea;color:#7356e9}
+    .menu-btn{color:#211e30;border-color:var(--line)}
+    .eyebrow{color:#7955e9}.pulse{background:#9b55e8;box-shadow:0 0 0 6px #9b55e81a}
+    h1,h2,h3{color:#171522}
+    .gradient{background:linear-gradient(100deg,#7255ed 5%,#bd4fce 55%,#3988e8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy,.section-head p,.about-copy p,.service-card p,.timeline-card p,.price-card .price-desc,.work-card p,.cta-band p,.contact-info>p{color:#686779}
+    .hero{background:radial-gradient(ellipse at 78% 44%,rgba(119,91,238,.09),transparent 32%)}
+    .orbit{border-color:#8f72ee30}.orbit:before,.orbit:after{background:#a855e8;box-shadow:0 0 20px #a855e8}.orbit:after{background:#4d8af1;box-shadow:0 0 20px #4d8af1}
+    .profile-card{border:1px solid rgba(90,68,155,.14);background:linear-gradient(145deg,#fff,#f0edff);box-shadow:0 30px 90px rgba(55,38,100,.14),0 0 70px #8b70ed16}
+    .live{color:#7754e9;border-color:#7754e944}.monogram{background:linear-gradient(135deg,#7658ef,#d35bc9);color:#fff;box-shadow:0 15px 40px #8064ed35}
+    .skill-pills span{color:#51496a;border-color:#dcd7ee;background:#fff}
+    .floating-chip{border:1px solid rgba(90,68,155,.14);background:#fff;color:#29253a;box-shadow:0 15px 40px rgba(44,32,80,.12)}
+    .chip-icon{color:#8c54e8}.trust-strip{border-color:var(--line);background:#fff}.trust-inner{color:#5f5c70}.trust-inner b{color:#8654e9}
+    .about-panel{border:1px solid #e5e0f2;background:radial-gradient(circle at 25% 20%,#c7b8ff65,transparent 45%),linear-gradient(145deg,#fff,#f0edff);box-shadow:0 20px 55px rgba(44,32,80,.06)}
+    .about-panel:after{color:#7955e90d}.about-panel .big-number{background:linear-gradient(90deg,#7355ef,#c34fc9);color:transparent;background-clip:text}
+    .check-list span{color:#383448}.check-list i{color:#8a56e9}
+    .service-card{border:1px solid #e6e2f0;background:linear-gradient(145deg,#fff,#faf9ff);box-shadow:0 12px 35px rgba(35,25,65,.035)}
+    .service-card:before{background:radial-gradient(circle at 0 0,#a477f51b,transparent 55%)}
+    .service-card:hover{border-color:#a98aef;box-shadow:0 20px 50px rgba(65,43,125,.10)}
+    .service-icon{background:#eee9ff;color:#7955e9}
+    .service-num{color:#d5cdec}
+    .timeline:before{background:linear-gradient(#7955e9,#c34fc9,transparent)}.timeline-dot{border-color:var(--bg);background:#a85be7;box-shadow:0 0 0 1px #a85be7}
+    .timeline-card{border:1px solid #e6e2f0;background:#fff;box-shadow:0 12px 35px rgba(35,25,65,.04)}
+    .timeline-meta{color:#8056e9}
+    .price-card{border:1px solid #e5e1ef;background:linear-gradient(150deg,#fff,#faf9ff);box-shadow:0 12px 35px rgba(35,25,65,.045)}
+    .price-card.featured{border-color:#a78bea;box-shadow:0 0 0 1px #a78bea22,0 25px 65px #8062ed18}
+    .popular{background:#eee8ff;color:#7652e8}
+    .price-line{background:var(--line)}.price-card li{color:#4f4b60}.price-card li:before{color:#8a56e9}
+    .portfolio-grid .work-card{border:1px solid #e3def0;background:linear-gradient(135deg,#fff,#f0edff);box-shadow:0 14px 38px rgba(35,25,65,.045)}
+    .work-card:nth-child(2){background:linear-gradient(135deg,#fff,#edf5ff)}.work-card:nth-child(3){background:linear-gradient(135deg,#fff,#f8edff)}.work-card:nth-child(4){background:linear-gradient(135deg,#fff,#fff2ed)}
+    .work-card:hover{border-color:#a98aef}.work-card:before{opacity:.8}.work-tag{color:#7955e9}.work-note{color:#777487}
+    .cta-band{border:1px solid #dcd2f5;background:radial-gradient(circle at 85% 10%,#d8c5ff80,transparent 35%),linear-gradient(120deg,#f1edff,#fff 72%);box-shadow:0 18px 50px rgba(52,35,100,.06)}
+    .contact-method{border-color:var(--line)}.contact-method small{color:#777487}
+    .contact-form{border:1px solid #e5e1ef;background:#fff;box-shadow:0 18px 50px rgba(35,25,65,.055)}
+    .field label{color:#514d63}.field input,.field textarea{border:1px solid #ded9eb;background:#fbfaff;color:#211e30}
+    .field input:focus,.field textarea:focus{border-color:#8b67ee;box-shadow:0 0 0 3px #8b67ee18}
+    footer{border-color:var(--line);color:#777487}.footer-links a:hover{color:#7955e9}
+    .back-top{border-color:#ddd6ef;background:#fff;color:#7455e9;box-shadow:0 8px 25px rgba(40,30,70,.1)}
+    .whatsapp-float{background:#e9f9ef;border:1px solid #8bd6a5;color:#147a3b;box-shadow:0 10px 30px rgba(25,90,50,.12)}
+    @media(max-width:700px){.nav-links{background:rgba(250,249,255,.98);border-color:var(--line)}}
+  </style>
+</head>
+<body>
+  <div class="top-glow"></div>
+  <header class="nav-wrap" id="navbar">
+    <nav class="container">
+      <a class="brand" href="#home"><span class="brand-mark">SK</span><span>SAMEER KHAN<small>SEO & Digital Growth</small></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#pricing">Pricing</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal show">
+          <div class="eyebrow"><span class="pulse"></span> Independent SEO Specialist · India</div>
+          <h1>Make your brand<br>impossible to <span class="gradient">ignore.</span></h1>
+          <p class="hero-copy">I’m Sameer Khan — an SEO specialist helping businesses build stronger search visibility through thoughtful strategy, technical precision and sustainable organic growth.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#contact">Discuss your project <span>↗</span></a><a class="btn btn-outline" href="#services">Explore services <span>↓</span></a></div>
+          <div class="micro-proof"><span class="proof-line"></span> Strategy first. Ethical execution. Measurable progress.</div>
+        </div>
+        <div class="hero-visual reveal delay-2">
+          <div class="orbit"></div><div class="orbit two"></div>
+          <div class="floating-chip chip-one"><span class="chip-icon">✦</span> Search strategy</div>
+          <div class="floating-chip chip-two"><span class="chip-icon">↗</span> Organic growth mindset</div>
+          <div class="profile-card">
+            <div class="card-top"><span class="mini-label">Your SEO growth partner</span><span class="live">● AVAILABLE</span></div>
+            <div class="monogram">SK</div>
+            <h3>Sameer Khan</h3><p>Freelance SEO Specialist</p>
+            <div class="skill-pills"><span>Technical SEO</span><span>On-page SEO</span><span>Link Building</span><span>AEO / GEO</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip"><div class="container trust-inner"><span><b>✳</b> Search-first strategy</span><span><b>⌁</b> White-hat approach</span><span><b>◈</b> Clear monthly reporting</span><span><b>◎</b> Human-led execution</span></div></div>
+
+    <section id="about"><div class="container about-grid">
+      <div class="about-panel reveal"><div class="eyebrow">A little about me</div><div class="big-number">SK.</div><h3>Clarity over shortcuts.</h3><p>Building search visibility with practical SEO work, honest communication and a focus on long-term results.</p></div>
+      <div class="about-copy reveal delay-1"><div class="eyebrow">01 / About Sameer Khan</div><div class="section-head" style="margin-bottom:10px"><h2>SEO that connects<br><span class="gradient">people to businesses.</span></h2></div>
+        <p>I’m Sameer Khan, a freelance SEO specialist based in Pali, Rajasthan. I work across on-page SEO, technical improvements, keyword research and ethical link building to help websites strengthen their organic presence.</p>
+        <p>My approach starts with understanding the business, its audience and its search landscape. From there, I build a practical plan, execute carefully and share progress in clear reports.</p>
+        <div class="check-list"><span><i>✓</i> Practical SEO strategy</span><span><i>✓</i> Ethical link building</span><span><i>✓</i> Transparent updates</span><span><i>✓</i> Growth-focused work</span></div>
+      </div>
+    </div></section>
+
+    <section id="services"><div class="container">
+      <div class="section-head center reveal"><div class="eyebrow">02 / What I do</div><h2>SEO services built around<br><span class="gradient">real business goals.</span></h2><p>From fixing technical roadblocks to earning relevant authority, each service supports a stronger and more useful search presence.</p></div>
+      <div class="services-grid">
+        <article class="service-card reveal"><span class="service-num">01</span><div class="service-icon">⌕</div><h3>Keyword Research</h3><p>Discover search opportunities, intent and relevant keyword themes to guide content and website priorities.</p></article>
+        <article class="service-card reveal delay-1"><span class="service-num">02</span><div class="service-icon">◫</div><h3>On-Page SEO</h3><p>Improve page structure, titles, headings, internal links and content relevance for users and search engines.</p></article>
+        <article class="service-card reveal delay-2"><span class="service-num">03</span><div class="service-icon">⌘</div><h3>Technical SEO</h3><p>Identify crawlability, indexation, performance and site-structure issues that can hold organic visibility back.</p></article>
+        <article class="service-card reveal"><span class="service-num">04</span><div class="service-icon">↗</div><h3>Off-Page SEO</h3><p>Build a thoughtful authority strategy focused on relevance, quality and a natural backlink profile.</p></article>
+        <article class="service-card reveal delay-1"><span class="service-num">05</span><div class="service-icon">✧</div><h3>Link Building</h3><p>Earn and build relevant backlinks through careful prospecting, quality checks and consistent reporting.</p></article>
+        <article class="service-card reveal delay-2"><span class="service-num">06</span><div class="service-icon">◎</div><h3>AEO & GEO</h3><p>Prepare useful, well-structured content for evolving answer engines and generative search experiences.</p></article>
+      </div>
+    </div></section>
+
+    <section id="experience"><div class="container">
+      <div class="section-head center reveal"><div class="eyebrow">03 / My journey</div><h2>Experience with a<br><span class="gradient">builder’s mindset.</span></h2><p>A practical path shaped by learning, client work and a continued focus on search marketing.</p></div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card"><div class="timeline-meta"><span>Professional experience</span><span>4 years · as provided</span></div><h3>Freelance SEO Specialist</h3><p>Working on SEO strategy, keyword research, on-page optimization, technical audits, off-page SEO and backlink campaigns for business websites.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card"><div class="timeline-meta"><span>Freelance Experience</span><span>Independent</span></div><h3>Freelance SEO Specialist</h3><p>Delivering practical SEO support focused on manual optimisation, ethical link building, transparent communication and monthly reporting.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card"><div class="timeline-meta"><span>Education</span><span>2025</span></div><h3>Bachelor of Computer Applications (BCA)</h3><p>Aishwarya College · Rajasthan, India.</p></div></div>
+      </div>
+    </div></section>
+
+    <section id="pricing"><div class="container">
+      <div class="section-head center reveal"><div class="eyebrow">04 / Flexible plans</div><h2>Choose a starting point.<br><span class="gradient">Scale with a strategy.</span></h2><p>These are starting service packages. The final scope should be agreed after reviewing your website, market and goals.</p></div>
+      <div class="pricing-grid">
+        <article class="price-card reveal"><h3>Silver</h3><p class="price-desc">A focused start for websites building their backlink foundation.</p><div class="price-line"></div><div class="eyebrow">15 trust links</div><ul><li>15 backlink placements</li><li>Indicative DA 20–30 range</li><li>Relevance and quality checks</li><li>Progress update</li><li>Monthly summary</li></ul><a class="btn btn-outline" href="#contact">Request a quote ↗</a></article>
+        <article class="price-card featured reveal delay-1"><span class="popular">Most selected</span><h3>Gold</h3><p class="price-desc">A broader authority-building campaign for growing websites.</p><div class="price-line"></div><div class="eyebrow">45 authority links</div><ul><li>45 backlink placements</li><li>Indicative DA 40–70 range</li><li>Relevance and quality checks</li><li>Weekly progress updates</li><li>Monthly report</li></ul><a class="btn btn-primary" href="#contact">Request a quote ↗</a></article>
+        <article class="price-card reveal delay-2"><h3>Diamond</h3><p class="price-desc">A tailored campaign for brands seeking a more advanced approach.</p><div class="price-line"></div><div class="eyebrow">100+ link opportunities</div><ul><li>100+ editorial / PR opportunities</li><li>Custom outreach approach</li><li>Quality-first review</li><li>Campaign progress updates</li><li>Reporting and next steps</li></ul><a class="btn btn-outline" href="#contact">Request a quote ↗</a></article>
+      </div>
+      <p class="work-note">Note: DA and placement availability are third-party / publisher-dependent indicators, not guaranteed Google ranking outcomes. Final deliverables, timelines and pricing are confirmed in a project proposal.</p>
+    </div></section>
+
+    <section id="portfolio"><div class="container">
+      <div class="section-head reveal"><div class="eyebrow">05 / Selected work</div><h2>Different websites.<br><span class="gradient">One thoughtful process.</span></h2><p>A snapshot of the types of SEO work I focus on. Detailed case studies and verified performance data can be added as they are approved for publication.</p></div>
+      <div class="portfolio-grid">
+        <article class="work-card reveal"><span class="work-tag">E-commerce SEO</span><h3>Product & category visibility</h3><p>Keyword mapping, product-page optimization and category content improvements for an online store.</p></article>
+        <article class="work-card reveal delay-1"><span class="work-tag">Local & service SEO</span><h3>Service-page foundations</h3><p>Search-intent alignment, location-relevant page structure and on-page improvements for service businesses.</p></article>
+        <article class="work-card reveal"><span class="work-tag">Authority building</span><h3>Relevant backlink campaigns</h3><p>Prospecting, backlink quality checks and transparent reporting to support off-page SEO activity.</p></article>
+        <article class="work-card reveal delay-1"><span class="work-tag">Technical SEO</span><h3>Website health & structure</h3><p>Technical reviews covering indexation, crawl paths, metadata and opportunities to improve site foundations.</p></article>
+      </div>
+      <p class="work-note">Project descriptions are service examples, not claims of specific ranking or traffic results.</p>
+    </div></section>
+
+    <section><div class="container"><div class="cta-band reveal"><div><div class="eyebrow">Have a website in mind?</div><h2>Let’s turn your SEO goals into a clear action plan.</h2><p>Tell me what you want to improve. I’ll help you identify a sensible next step.</p></div><a class="btn btn-primary" href="#contact">Start a conversation ↗</a></div></div></section>
+
+    <section id="contact"><div class="container">
+      <div class="section-head center reveal"><div class="eyebrow">06 / Contact</div><h2>Let’s talk about<br><span class="gradient">your next growth move.</span></h2><p>Share a few details about your website and what you’re trying to achieve.</p></div>
+      <div class="contact-grid">
+        <div class="contact-info reveal"><div class="eyebrow">Get in touch</div><h3>Good projects start<br>with a conversation.</h3><p>For SEO projects, audits, link-building campaigns or collaboration enquiries, reach out using the details below.</p>
+          <a class="contact-method" href="mailto:knightrankers@gmail.com"><span class="service-icon">✉</span><span><small>Email</small><strong>knightrankers@gmail.com</strong></span></a>
+          <div class="contact-method"><span class="service-icon">⌖</span><span><small>Based in</small><strong>Pali, Rajasthan, India</strong></span></div>
+        </div>
+        <form class="contact-form reveal delay-1" id="contactForm">
+          <div class="form-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div></div>
+          <div class="field"><label for="website">Website URL</label><input id="website" name="website" placeholder="https://yourwebsite.com"></div>
+          <div class="field"><label for="message">How can I help?</label><textarea id="message" name="message" placeholder="Tell me about your SEO goals..." required></textarea></div>
+          <button class="btn btn-primary" type="submit">Send project enquiry ↗</button>
+        </form>
+      </div>
+    </div></section>
+  </main>
+
+  <footer><div class="container footer-inner"><div>© <span id="year"></span> Sameer Khan. Built with clarity & purpose.</div><div class="footer-links"><a href="#home">Back to top ↑</a><a href="mailto:knightrankers@gmail.com">Email</a></div></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Sameer%2C%20I%20want%20to%20discuss%20an%20SEO%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◉ WhatsApp</a>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script>
+    const navbar=document.getElementById('navbar');
+    const backTop=document.getElementById('backTop');
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    window.addEventListener('scroll',()=>{
+      navbar.classList.toggle('scrolled',window.scrollY>25);
+      backTop.classList.toggle('visible',window.scrollY>500);
+    });
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+    backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}});
+    },{threshold:.12});
+    document.querySelectorAll('.reveal:not(.show)').forEach(el=>observer.observe(el));
+    document.getElementById('contactForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const website=document.getElementById('website').value.trim();
+      const message=document.getElementById('message').value.trim();
+      const subject=encodeURIComponent('SEO Project Enquiry — '+name);
+      const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nWebsite: '+website+'\n\nRequirements:\n'+message);
+      window.location.href='mailto:knightrankers@gmail.com?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
